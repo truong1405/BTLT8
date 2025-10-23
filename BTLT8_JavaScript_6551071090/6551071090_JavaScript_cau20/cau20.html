@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Slider Ảnh</title>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <style>
+        .slider-container {
+            position: relative;
+            width: 800px;
+            overflow: hidden;
+            margin: 0 auto;
+        }
+        .slider {
+            display: flex;
+            transition: transform 0.5s ease;
+        }
+        .slide {
+            min-width: 160px; /* Chiều rộng mỗi ảnh */
+            height: 120px;
+            margin: 0 5px;
+        }
+        .slide img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        .arrow {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            background-color: rgba(0, 0, 0, 0.5);
+            color: white;
+            border: none;
+            padding: 10px;
+            cursor: pointer;
+        }
+        #prevArrow {
+            left: 10px;
+        }
+        #nextArrow {
+            right: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="slider-container">
+        <button id="prevArrow" class="arrow">&lt;</button>
+        <div class="slider" id="slider">
+            <div class="slide"><img src="https://cdn.youmed.vn/tin-tuc/wp-content/uploads/2021/05/mo-long-1024x576.jpg" alt="Image 1"></div>
+            <div class="slide"><img src="https://i.pinimg.com/736x/e1/fa/a6/e1faa6c56299b04e873eb3fbf457274f.jpg" alt="Image 2"></div>
+            <div class="slide"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRP58BThyiz2fcbRspXWHg9B_HM-XNupfQfog&s" alt="Image 3"></div>
+            <div class="slide"><img src="https://prod-cdn.pharmacity.io/blog/Hoa-cut-lon.png?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAUYXZVMJMURHIYJSN%2F20240806%2Fap-southeast-1%2Fs3%2Faws4_request&X-Amz-Date=20240806T081914Z&X-Amz-SignedHeaders=host&X-Amz-Expires=600&X-Amz-Signature=2c8da3871b99981857c1e9e1f59790e89c8df26a6f4a4904b6ce82538c5d0c2d" alt="Image 4"></div>
+            <div class="slide"><img src="https://cayantraidetrong.com/wp-content/uploads/2021/07/cay-ca-tim-1.jpg" alt="Image 5"></div>
+            <div class="slide"><img src="https://stc.hoatuoihoangnga.com/data/uploads/news/16/hoa-mong-bo-la-gi-nhung-dieu-thu-vi-can-biet-ve-hoa-mong-bo-1598980053512.jpg?v=1598980053" alt="Image 6"></div>
+            <div class="slide"><img src="https://i.ytimg.com/vi/lF8NkU1TCGA/maxresdefault.jpg" alt="Image 7"></div>
+            <div class="slide"><img src="https://cdn.eva.vn/upload/2-2021/images/2021-05-14/image3-1620966700-666-width600height400.jpg" alt="Image 8"></div>
+        </div>
+        <button id="nextArrow" class="arrow">&gt;</button>
+    </div>
+
+    <script src="cau20.js"></script>
+</body>
+</html>

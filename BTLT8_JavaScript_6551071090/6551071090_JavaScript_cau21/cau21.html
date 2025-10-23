@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Cau 21</title>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <style>
+        body {
+            background: #02A8B5;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding-top: 40px;
+            color: white;
+        }
+
+        h1 {
+            margin-bottom: 10px;
+            letter-spacing: 1px;
+        }
+
+        p {
+            margin: 5px;
+            font-size: 14px;
+            opacity: 0.8;
+        }
+
+        #todo-container {
+            background: #00BCD4;
+            width: 400px;
+            margin: 20px auto;
+            padding: 20px;
+            border-radius: 8px;
+        }
+
+        #newItem {
+            width: 70%;
+            padding: 10px;
+            border: none;
+            border-radius: 4px;
+            outline: none;
+        }
+
+        #addBtn {
+            padding: 10px 15px;
+            border: none;
+            border-radius: 4px;
+            background: #004E92;
+            color: white;
+            cursor: pointer;
+        }
+
+        #addBtn:hover {
+            background: #003f7f;
+        }
+
+        ul {
+            list-style: none;
+            padding: 0;
+            margin-top: 15px;
+        }
+
+        li {
+            background: #26C6DA;
+            margin: 8px 0;
+            padding: 10px;
+            border-radius: 5px;
+            text-align: left;
+            position: relative;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        li.completed {
+            background: #4CAF50;
+            text-decoration: line-through;
+            color: #fff;
+        }
+
+        .remove {
+            position: absolute;
+            right: 10px;
+            top: 7px;
+            background: #0288D1;
+            border: none;
+            color: white;
+            padding: 5px 9px;
+            border-radius: 50%;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        .remove:hover {
+            background: #01579B;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>WORK TO-DOS</h1>
+    <p>Enter text into the input field to add items to your list.</p>
+    <p>Click the item to mark it as complete.</p>
+    <p>Click the "X" to remove the item from your list.</p>
+
+    <div id="todo-container">
+        <input type="text" id="newItem" placeholder="New item...">
+        <button id="addBtn">+</button>
+        <ul id="todoList">
+            <li class="completed">Làm việc nhà<button class="remove">X</button></li>
+            <li>Học Lập Trình<button class="remove">X</button></li>
+        </ul>
+    </div>
+
+    <script src="cau21.js"></script>
+
+</body>
+
+</html>
